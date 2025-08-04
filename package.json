@@ -1,0 +1,20 @@
+{
+  "name": "voidwxrld-app",
+  "version": "1.0.0",
+  "description": "an human bot when added in server if my username is pinged my username is VoidWxrld he will reply that if im online it will reply like my dc online stuff and if im offline it will reply like it",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "keywords": ["discord", "bot", "voidwxrld", "ai-generated"],
+  "author": "Built with VoidWxrld AI Bot Builder",
+  "license": "MIT"
+}
